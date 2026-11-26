@@ -1,4 +1,4 @@
-# ===== 瀵嗛挜涓庡嚟璇侊細缁濆涓嶈鎻愪氦 =====
+# ===== Secrets & Credentials: never commit =====
 .env
 .env.*
 *.env
@@ -12,7 +12,7 @@ config.local.*
 api_key.txt
 token.txt
 
-# ===== 甯歌浜戜笌閮ㄧ讲閰嶇疆 =====
+# ===== Cloud & deployment config =====
 .aws/
 .gcp/
 .azure/
@@ -21,7 +21,7 @@ kubeconfig
 docker-compose.override.yml
 terraform.tfstate*
 
-# ===== 杩愯鏃朵笌缂撳瓨 =====
+# ===== Runtime & cache =====
 __pycache__/
 *.py[cod]
 .venv/
@@ -32,14 +32,14 @@ build/
 .cache/
 *.log
 
-# ===== 缂栬緫鍣ㄤ笌绯荤粺 =====
+# ===== Editor & OS =====
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
 desktop.ini
 
-# ===== 鏁版嵁搴撲笌澶囦唤 =====
+# ===== Database & backups =====
 *.sql
 *.sql.gz
 *.dump
