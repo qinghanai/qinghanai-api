@@ -1,0 +1,47 @@
+# ===== 瀵嗛挜涓庡嚟璇侊細缁濆涓嶈鎻愪氦 =====
+.env
+.env.*
+*.env
+*.key
+*.pem
+*.p12
+*.pfx
+secrets.json
+credentials.json
+config.local.*
+api_key.txt
+token.txt
+
+# ===== 甯歌浜戜笌閮ㄧ讲閰嶇疆 =====
+.aws/
+.gcp/
+.azure/
+kubeconfig
+*.kubeconfig
+docker-compose.override.yml
+terraform.tfstate*
+
+# ===== 杩愯鏃朵笌缂撳瓨 =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+dist/
+build/
+.cache/
+*.log
+
+# ===== 缂栬緫鍣ㄤ笌绯荤粺 =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 鏁版嵁搴撲笌澶囦唤 =====
+*.sql
+*.sql.gz
+*.dump
+*.bak
+backup/
